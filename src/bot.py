@@ -131,6 +131,7 @@ async def deep(update: Update, contex: ContextTypes.DEFAULT_TYPE):
     contex.user_data["deep_crawl"] = enabled
     state = "ON ✅" if enabled else "OFF ❌"
     await update.message.reply_text(f"Deep crawl is now {state}")
+    print(f"[INFO]/deep status: {state}")
 
 
 async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
